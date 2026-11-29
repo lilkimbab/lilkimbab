@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/lilkimbab/Proofy"><img src="assets/card-proofy.svg" width="49%" alt="Proofy: 학습 자료로 강의와 문제를 만드는 AI 튜터" /></a>
-  <a href="https://github.com/lilkimbab/2026_OIBC"><img src="assets/card-oibc-award.svg" width="49%" alt="2026 OIBC: 태양광 발전량 예측 대회 최우수상" /></a>
+  <a href="https://github.com/lilkimbab/2026_OIBC"><img src="assets/card-oibc-award-ug.svg" width="49%" alt="2026 OIBC: 태양광 발전량 예측 대회 학부 부문 최우수상" /></a>
 </p>
 
 <p align="center">
