@@ -2,6 +2,8 @@
 
 I study computer science at UNIST. My interests include computer vision, robotics and machine learning.
 
+**Email** [parkjune@unist.ac.kr](mailto:parkjune@unist.ac.kr)
+
 ## Awards
 
 **[2026 POSTECH OIBC Big Data Challenge](https://github.com/lilkimbab/2026_OIBC)**  
